@@ -10,5 +10,39 @@
   "theme_color": "#ff7b00",
   "id": "https://bapimarndi757014-stack.github.io/FIRE-ZONE-BATTLE-ROYALE/",
   "description": "Survive, loot, and get Booyah in FIRE ZONE Battle Royale.",
-  "lang": "en"
+  "lang": "en",
+  "icons": [
+    {
+      "src": "./launchericon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./launchericon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "./screenshots/lobby.png",
+      "sizes": "1080x2400",
+      "type": "image/png",
+      "form_factor": "narrow"
+    },
+    {
+      "src": "./screenshots/gameplay.png",
+      "sizes": "1080x2400",
+      "type": "image/png",
+      "form_factor": "narrow"
+    },
+    {
+      "src": "./screenshots/topup.png",
+      "sizes": "1080x2400",
+      "type": "image/png",
+      "form_factor": "narrow"
+    }
+  ]
 }
